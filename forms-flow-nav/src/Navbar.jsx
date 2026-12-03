@@ -466,6 +466,23 @@ const isUserManager = userRoles?.includes("manage_users");
           {t("Feedback")}
         </Nav.Link>
       )}
+      {ENABLE_SUPPORT_MODULE && (
+        <Nav.Link
+          eventKey={"resources"}
+          as={Link}
+          to={`${baseUrl}resources`}
+          id="resources-nav-link"
+          data-testid="resources-nav-link"
+          className={`nav-menu-item py-md-3 px-0 mx-2 ${
+            pathname.match(createURLPathMatchExp("resources", baseUrl))
+              ? "active"
+              : ""
+          }`}
+        >
+          <i className="fa-solid fa-book me-2" />
+          {t("Resources")}
+        </Nav.Link>
+      )}
     </Nav>
 
     <Nav className="nav-user" data-testid="nav-user">

@@ -76,6 +76,7 @@ const Sidebar = React.memo(({ props, sidenavHeight="100%" }) => {
   const showApplications = setShowApplications(userDetail?.groups);
   const [activeKey,setActiveKey] = useState(0);
   const FEEDBACK_ROUTE = "feedback";
+  const RESOURCES_ROUTE = "resources";
   const [reviewTaskCount, setReviewTaskCount] = useState(0);
 
   const getInitials = (name) => {
@@ -187,7 +188,7 @@ const Sidebar = React.memo(({ props, sidenavHeight="100%" }) => {
     },
     SUPPORT: {
       value: "support",
-      supportedRoutes: ["feedback"],
+      supportedRoutes: ["feedback", "resources"],
     },
   };  
   
@@ -402,6 +403,10 @@ const Sidebar = React.memo(({ props, sidenavHeight="100%" }) => {
                   {
                     name: "Feedback",
                     path: FEEDBACK_ROUTE
+                  },
+                  {
+                    name: "Resources",
+                    path: RESOURCES_ROUTE
                   }
                 ]}
                 subscribe={props.subscribe}
