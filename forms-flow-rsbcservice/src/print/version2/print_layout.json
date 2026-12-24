@@ -211,7 +211,8 @@
         "start": {
           "x": 10,
           "y": 27
-        }
+        },
+        "max_width": 95.3
       },
       "DRIVER_DL_NUMBER": {
         "field_type": "text",
@@ -220,7 +221,8 @@
         "start": {
           "x": 10,
           "y": 34.5
-        }
+        },
+        "max_width": 43.2
       },
       "DRIVER_DL_PROVINCE": {
         "field_type": "text",
@@ -229,7 +231,8 @@
         "start": {
           "x": 57,
           "y": 34.5
-        }
+        },
+        "max_width": 19.8
       },
       "DRIVER_DOB": {
         "field_type": "text",
@@ -252,7 +255,8 @@
         "start": {
           "x": 10,
           "y": 41.5
-        }
+        },
+        "max_width": 95.3
       },
       "REASON_ALCOHOL_215": {
         "field_type": "checkbox",
@@ -323,7 +327,8 @@
         "start": {
           "x": 7.5,
           "y": 81.5
-        }
+        },
+        "max_width": 97.8
       },
       "OFFICER_LAST_NAME": {
         "field_type": "text",
@@ -332,7 +337,8 @@
         "start": {
           "x": 7.5,
           "y": 88.5
-        }
+        },
+        "max_width": 72.9
       },
       "OFFICER_BADGE_NUMBER": {
         "field_type": "text",
@@ -341,7 +347,8 @@
         "start": {
           "x": 84,
           "y": 88.5
-        }
+        },
+        "max_width": 21.3
       },
       "AGENCY_NAME": {
         "field_type": "text",
@@ -350,7 +357,8 @@
         "start": {
           "x": 7.5,
           "y": 96
-        }
+        },
+        "max_width": 58.6
       },
       "AGENCY_FILE_NUMBER": {
         "field_type": "text",
@@ -359,7 +367,8 @@
         "start": {
           "x": 68.5,
           "y": 96
-        }
+        },
+        "max_width": 36.7
       },
       "OWNER_NAME": {
         "field_type": "text",
@@ -371,7 +380,8 @@
         "start": {
           "x": 10,
           "y": 106.5
-        }
+        },
+        "max_width": 95.4
       },
       "OWNER_ADDRESS": {
         "field_type": "text",
@@ -383,7 +393,8 @@
         "start": {
           "x": 10,
           "y": 113.5
-        }
+        },
+        "max_width": 66.1
       },
       "OWNER_PROVINCE": {
         "field_type": "text",
@@ -392,7 +403,8 @@
         "start": {
           "x": 80,
           "y": 113.5
-        }
+        },
+        "max_width": 9.0
       },
       "OWNER_POSTAL_CODE": {
         "field_type": "text",
@@ -401,7 +413,8 @@
         "start": {
           "x": 92.5,
           "y": 113.5
-        }
+        },
+        "max_width": 12.8
       },
       "VEHICLE_LICENSE_NUMBER": {
         "field_type": "text",
@@ -410,7 +423,8 @@
         "start": {
           "x": 10,
           "y": 120.5
-        }
+        },
+        "max_width": 18.1
       },
       "VEHICLE_JURISDICTION": {
         "field_type": "text",
@@ -419,7 +433,8 @@
         "start": {
           "x": 32,
           "y": 120.5
-        }
+        },
+        "max_width": 15.5
       },
       "VEHICLE_LICENSE_YEAR": {
         "field_type": "text",
@@ -455,7 +470,8 @@
         "start": {
           "x": 10,
           "y": 127.5
-        }
+        },
+        "max_width": 18.1
       },
       "VEHICLE_MAKE": {
         "field_type": "text",
@@ -465,7 +481,8 @@
         "start": {
           "x": 50,
           "y": 120.5
-        }
+        },
+        "max_width": 26.0
       },
       "VEHICLE_MODEL": {
         "field_type": "text",
@@ -475,7 +492,8 @@
         "start": {
           "x": 80,
           "y": 120.5
-        }
+        },
+        "max_width": 25.3
       },
       "VEHICLE_YEAR": {
         "field_type": "text",
@@ -484,7 +502,8 @@
         "start": {
           "x": 50,
           "y": 127.5
-        }
+        },
+        "max_width": 12.9
       },
       "VEHICLE_COLOR": {
         "field_type": "text",
@@ -493,7 +512,8 @@
         "start": {
           "x": 32,
           "y": 127
-        }
+        },
+        "max_width": 15.5
       },
       "VEHICLE_NSC_PUJ": {
         "field_type": "text",
@@ -502,7 +522,8 @@
         "start": {
           "x": 66,
           "y": 127.5
-        }
+        },
+        "max_width": 12.5
       },
       "VEHICLE_NSC_NUMBER": {
         "field_type": "text",
@@ -511,7 +532,8 @@
         "start": {
           "x": 81,
           "y": 127.5
-        }
+        },
+        "max_width": 24.3
       },
       "VEHICLE_VIN": {
         "field_type": "text",
@@ -520,7 +542,8 @@
         "start": {
           "x": 10,
           "y": 133.5
-        }
+        },
+        "max_width": 62.4
       },
       "OWNER_PHONE_AREA_CODE": {
         "field_type": "text",
@@ -529,7 +552,8 @@
         "start": {
           "x": 77.5,
           "y": 133.5
-        }
+        },
+        "max_width": 27.8
       },
       "NOT_IMPOUNDED": {
         "field_type": "checkbox",
@@ -558,7 +582,8 @@
         "start": {
           "x": 44.5,
           "y": 141
-        }
+        },
+        "max_width": 60.8
       },
       "IMPOUNDED_LOT": {
         "field_type": "text",
@@ -567,7 +592,8 @@
         "start": {
           "x": 56,
           "y": 150.5
-        }
+        },
+        "max_width": 49.3
       },
       "IMPOUNDED_ADDRESS": {
         "field_type": "text",
@@ -579,7 +605,8 @@
         "start": {
           "x": 7,
           "y": 156
-        }
+        },
+        "max_width": 55
       },
       "IMPOUNDED_PHONE_AREA_CODE": {
         "field_type": "text",
@@ -588,7 +615,8 @@
         "start": {
           "x": 75.5,
           "y": 156
-        }
+        },
+        "max_width": 30.0
       },
       "RELEASE_LOCATION_KEYS": {
         "field_type": "text",
@@ -597,7 +625,8 @@
         "start": {
           "x": 8,
           "y": 172
-        }
+        },
+        "max_width": 47.1
       },
       "RELEASE_LOCATION_VEHICLE": {
         "field_type": "text",
@@ -606,7 +635,8 @@
         "start": {
           "x": 60,
           "y": 172
-        }
+        },
+        "max_width": 45.3
       },
       "RELEASE_PERSON": {
         "field_type": "text",
@@ -615,7 +645,8 @@
         "start": {
           "x": 7.25,
           "y": 178.5
-        }
+        },
+        "max_width": 32.6
       },
       "RELEASE_DATE": {
         "field_type": "text",
@@ -720,7 +751,8 @@
         "start": {
           "x": 160.2,
           "y": 74.75
-        }
+        },
+        "max_width": 54.9
       },
       "REASONABLE_GROUNDS_TEST_PHYSICAL_COORDINATION": {
         "field_type": "checkbox",
@@ -798,7 +830,8 @@
         "start": {
           "x": 175.4,
           "y": 90
-        }
+        },
+        "max_width": 12.5
       },
       "REASONABLE_GROUNDS_DRUG_ABILITY_TO_DRIVE_AFFECTED": {
         "field_type": "checkbox",
@@ -974,7 +1007,8 @@
         "start": {
           "x": 176,
           "y": 151.5
-        }
+        },
+        "max_width": 11.9
       },
       "REQUESTED_PRESCRIBED_TEST_USED_ALCOHOL_INSTRUMENT": {
         "field_type": "checkbox",
@@ -1013,7 +1047,8 @@
         "start": {
           "x": 165.25,
           "y": 132
-        }
+        },
+        "max_width": 49.9
       },
       "REQUESTED_PRESCRIBED_TEST_USED_DRUG_INSTRUMENT": {
         "field_type": "checkbox",
@@ -1061,7 +1096,8 @@
         "start": {
           "x": 176,
           "y": 151.5
-        }
+        },
+        "max_width": 11.9
       },
       "REQUESTED_CAN_DRIVE_DRUG": {
         "field_type": "checkbox",
@@ -1090,7 +1126,8 @@
         "start": {
           "x": 118.5,
           "y": 190
-        }
+        },
+        "max_width": 61.6
       },
       "ECOS_OFFICER_BADGE_NUMBER": {
         "field_type": "text",
@@ -1099,7 +1136,8 @@
         "start": {
           "x": 182.5,
           "y": 190
-        }
+        },
+        "max_width": 32.5
       },
       "ECOS_AGENCY_NAME": {
         "field_type": "text",
@@ -1108,7 +1146,8 @@
         "start": {
           "x": 118.5,
           "y": 196
-        }
+        },
+        "max_width": 61.6
       },
       "ECOS_NOTICE_DAY": {
         "field_type": "text",
@@ -1137,7 +1176,8 @@
         "start": {
           "x": 175,
           "y": 176
-        }
+        },
+        "max_width": 22.3
       },
       "ECOS_DRIVER_NAME": {
         "field_type": "text",
@@ -1149,7 +1189,8 @@
         "start": {
           "x": 126,
           "y": 180
-        }
+        },
+        "max_width": 71.3
       },
       "ECOS_DATE_CERTIFIED": {
         "field_type": "text",
@@ -1225,7 +1266,8 @@
         "start": {
           "x": 53,
           "y": 30
-        }
+        },
+        "max_width": 82.6
       },
       "DRIVER_DOB": {
         "field_type": "text",
@@ -1252,7 +1294,8 @@
         "start": {
           "x": 53,
           "y": 37.5
-        }
+        },
+        "max_width": 59.7
       },
       "DRIVER_DL_PROVINCE": {
         "field_type": "text",
@@ -1261,7 +1304,8 @@
         "start": {
           "x": 115,
           "y": 37.5
-        }
+        },
+        "max_width": 15.5
       },
       "DRIVER_DL_CLASS": {
         "field_type": "text",
@@ -1270,7 +1314,8 @@
         "start": {
           "x": 133.5,
           "y": 37.5
-        }
+        },
+        "max_width": 6.2
       },
       "DRIVER_DL_EXPIRY": {
         "field_type": "text",
@@ -1279,7 +1324,8 @@
         "start": {
           "x": 142.5,
           "y": 37.5
-        }
+        },
+        "max_width": 10.7
       },
       "DRIVER_IS_OWNER": {
         "field_type": "checkbox",
@@ -1301,7 +1347,8 @@
         "start": {
           "x": 53,
           "y": 51
-        }
+        },
+        "max_width": 92.5
       },
       "OWNER_DOB": {
         "field_type": "text",
@@ -1322,7 +1369,8 @@
         "start": {
           "x": 53,
           "y": 60
-        }
+        },
+        "max_width": 95.9
       },
       "OWNER_PROVINCE": {
         "field_type": "text",
@@ -1331,7 +1379,8 @@
         "start": {
           "x": 152,
           "y": 60
-        }
+        },
+        "max_width": 8.5
       },
       "OWNER_POSTAL_CODE": {
         "field_type": "text",
@@ -1340,7 +1389,8 @@
         "start": {
           "x": 163,
           "y": 60
-        }
+        },
+        "max_width": 11.4
       },
       "OWNER_PHONE_AREA_CODE": {
         "field_type": "text",
@@ -1349,7 +1399,8 @@
         "start": {
           "x": 53,
           "y": 67
-        }
+        },
+        "max_width": 36.8
       },
       "OWNER_EMAIL": {
         "field_type": "text",
@@ -1358,7 +1409,8 @@
         "start": {
           "x": 95,
           "y": 67
-        }
+        },
+        "max_width": 79.3
       },
       "VEHICLE_LICENSE_NUMBER": {
         "field_type": "text",
@@ -1367,7 +1419,8 @@
         "start": {
           "x": 53,
           "y": 77
-        }
+        },
+        "max_width": 23.7
       },
       "VEHICLE_JURISDICTION": {
         "field_type": "text",
@@ -1376,7 +1429,8 @@
         "start": {
           "x": 80,
           "y": 77
-        }
+        },
+        "max_width": 8.4
       },
       "VEHICLE_MAKE": {
         "field_type": "text",
@@ -1386,7 +1440,8 @@
         "start": {
           "x": 92,
           "y": 77
-        }
+        },
+        "max_width": 22.5
       },
       "VEHICLE_MODEL": {
         "field_type": "text",
@@ -1396,7 +1451,8 @@
         "start": {
           "x": 118,
           "y": 77
-        }
+        },
+        "max_width": 21.9
       },
       "VEHICLE_YEAR": {
         "field_type": "text",
@@ -1405,7 +1461,8 @@
         "start": {
           "x": 143,
           "y": 77
-        }
+        },
+        "max_width": 10.5
       },
       "VEHICLE_COLOR": {
         "field_type": "text",
@@ -1414,7 +1471,8 @@
         "start": {
           "x": 157,
           "y": 77
-        }
+        },
+        "max_width": 17.4
       },
       "VEHICLE_NSC_NUMBER": {
         "field_type": "text",
@@ -1432,7 +1490,8 @@
         "start": {
           "x": 53,
           "y": 85
-        }
+        },
+        "max_width": 23.7
       },
       "IS_VEHICLE_NSC": {
         "field_type": "checkbox",
@@ -1451,7 +1510,8 @@
         "start": {
           "x": 85,
           "y": 85
-        }
+        },
+        "max_width": 53.7
       },
       "NOTICE_DATE": {
         "field_type": "text",
@@ -1479,7 +1539,8 @@
         "start": {
           "x": 74,
           "y": 99
-        }
+        },
+        "max_width": 35
       },
       "LOCATION_CITY": {
         "field_type": "text",
@@ -1488,7 +1549,8 @@
         "start": {
           "x": 120,
           "y": 99
-        }
+        },
+        "max_width": 38.8
       },
       "IMPOUNDMENT_DURATION_3": {
         "field_type": "checkbox",
@@ -1531,7 +1593,8 @@
         "start": {
           "x": 150,
           "y": 115
-        }
+        },
+        "max_width": 24.4
       },
       "REASON_EXCESSIVE_SPEED": {
         "field_type": "checkbox",
@@ -1610,7 +1673,8 @@
         "start": {
           "x": 148,
           "y": 147
-        }
+        },
+        "max_width": 26.4
       },
       "IMPOUND_DATE": {
         "field_type": "text",
@@ -1628,7 +1692,8 @@
         "start": {
           "x": 119,
           "y": 156
-        }
+        },
+        "max_width": 55.5
       },
       "IMPOUNDED_ADDRESS": {
         "field_type": "text",
@@ -1637,7 +1702,8 @@
         "start": {
           "x": 54,
           "y": 163.5
-        }
+        },
+        "max_width": 40.9
       },
       "IMPOUND_LOT_CITY": {
         "field_type": "text",
@@ -1646,7 +1712,8 @@
         "start": {
           "x": 99,
           "y": 163.5
-        }
+        },
+        "max_width": 22.2
       },
       "IMPOUND_LOT_PHONE": {
         "field_type": "text",
@@ -1655,7 +1722,8 @@
         "start": {
           "x": 138,
           "y": 163.5
-        }
+        },
+        "max_width": 36.5
       },
       "OFFICER_LAST_NAME": {
         "field_type": "text",
@@ -1664,7 +1732,8 @@
         "start": {
           "x": 54,
           "y": 172
-        }
+        },
+        "max_width": 40.9
       },
       "OFFICER_SIGNATURE": {
         "field_type": "text",
@@ -1673,7 +1742,8 @@
         "start": {
           "x": 98,
           "y": 172
-        }
+        },
+        "max_width": 36.2
       },
       "OFFICER_BADGE_NUMBER": {
         "field_type": "text",
@@ -1682,7 +1752,8 @@
         "start": {
           "x": 136,
           "y": 172
-        }
+        },
+        "max_width": 39.3
       },
       "AGENCY_NAME": {
         "field_type": "text",
@@ -1691,7 +1762,8 @@
         "start": {
           "x": 54,
           "y": 177.5
-        }
+        },
+        "max_width": 66.7
       },
       "AGENCY_FILE_NUMBER": {
         "field_type": "text",
@@ -1700,7 +1772,8 @@
         "start": {
           "x": 123,
           "y": 177.5
-        }
+        },
+        "max_width": 52.3
       },
       "ILO_COPY": {
         "field_type": "always",
@@ -1752,7 +1825,8 @@
         "start": {
           "x": 51.5,
           "y": 34.5
-        }
+        },
+        "max_width": 86.0
       },
       "REPORT_DRIVER_DL_NUMBER": {
         "field_type": "text",
@@ -1761,7 +1835,8 @@
         "start": {
           "x": 51.5,
           "y": 41
-        }
+        },
+        "max_width": 55.8
       },
       "SUSPECTED_BC_RESIDENT": {
         "field_type": "checkbox",
@@ -1790,7 +1865,8 @@
         "start": {
           "x": 81,
           "y": 55.75
-        }
+        },
+        "max_width": 55.2
       },
       "REPORT_DRIVER_DL_PROVINCE": {
         "field_type": "text",
@@ -1799,7 +1875,8 @@
         "start": {
           "x": 142,
           "y": 55.75
-        }
+        },
+        "max_width": 15.1
       },
       "REPORT_DRIVER_DL_EXPIRY": {
         "field_type": "text",
@@ -1809,7 +1886,8 @@
         "start": {
           "x": 162,
           "y": 55.75
-        }
+        },
+        "max_width": 8.2
       },
       "LINKAGE_KEYS": {
         "field_type": "checkbox",
@@ -1828,7 +1906,8 @@
         "start": {
           "x": 77,
           "y": 66.25
-        }
+        },
+        "max_width": 61.4
       },
       "LINKAGE_OPERATOR": {
         "field_type": "checkbox",
@@ -1907,7 +1986,8 @@
         "start": {
           "x": 90,
           "y": 97
-        }
+        },
+        "max_width": 15
       },
       "VEHICLE_SPEED": {
         "field_type": "text",
@@ -1916,7 +1996,8 @@
         "start": {
           "x": 128,
           "y": 97
-        }
+        },
+        "max_width": 13.7
       },
       "SPEED_IS_VISUAL": {
         "field_type": "checkbox",
@@ -2073,7 +2154,8 @@
         "start": {
           "x": 52.75,
           "y": 173.75
-        }
+        },
+        "max_width": 40.0
       },
       "REPORT_OFFICER_SIGNATURE": {
         "field_type": "text",
@@ -2082,7 +2164,8 @@
         "start": {
           "x": 96,
           "y": 173.75
-        }
+        },
+        "max_width": 44.8
       },
       "REPORT_OFFICER_BADGE_NUMBER": {
         "field_type": "text",
@@ -2091,7 +2174,8 @@
         "start": {
           "x": 143,
           "y": 173.75
-        }
+        },
+        "max_width": 32.1
       },
       "REPORT_AGENCY_NAME": {
         "field_type": "text",
@@ -2100,7 +2184,8 @@
         "start": {
           "x": 52.75,
           "y": 178.5
-        }
+        },
+        "max_width": 74.4
       },
       "REPORT_AGENCY_FILE_NUMBER": {
         "field_type": "text",
@@ -2109,7 +2194,8 @@
         "start": {
           "x": 130,
           "y": 178.5
-        }
+        },
+        "max_width": 45.1
       },
       "DETAILS_OFFICER_LAST_NAME": {
         "field_type": "text",
@@ -2118,7 +2204,8 @@
         "start": {
           "x": 52.75,
           "y": 173.75
-        }
+        },
+        "max_width": 40.0
       },
       "DETAILS_OFFICER_SIGNATURE": {
         "field_type": "text",
@@ -2127,7 +2214,8 @@
         "start": {
           "x": 96,
           "y": 173.75
-        }
+        },
+        "max_width": 44.8
       },
       "DETAILS_OFFICER_BADGE_NUMBER": {
         "field_type": "text",
@@ -2136,7 +2224,8 @@
         "start": {
           "x": 143,
           "y": 173.75
-        }
+        },
+        "max_width": 32.1
       },
       "DETAILS_AGENCY_NAME": {
         "field_type": "text",
@@ -2145,7 +2234,8 @@
         "start": {
           "x": 52.75,
           "y": 178.5
-        }
+        },
+        "max_width": 74.4
       },
       "DETAILS_AGENCY_FILE_NUMBER": {
         "field_type": "text",
@@ -2154,7 +2244,8 @@
         "start": {
           "x": 130,
           "y": 178.5
-        }
+        },
+        "max_width": 45.1
       }
     },
     "DRIVER": [
@@ -2474,7 +2565,8 @@
         "start": {
           "x": 10,
           "y": 25
-        }
+        },
+        "max_width": 95.2
       },
       "DRIVER_DL_NUMBER": {
         "field_type": "text",
@@ -2483,7 +2575,8 @@
         "start": {
           "x": 10,
           "y": 32.5
-        }
+        },
+        "max_width": 42.4
       },
       "DRIVER_DOB": {
         "field_type": "text",
@@ -2506,7 +2599,8 @@
         "start": {
           "x": 10,
           "y": 40
-        }
+        },
+        "max_width": 95.2
       },
       "DRIVER_PHONE": {
         "field_type": "text",
@@ -2515,7 +2609,8 @@
         "start": {
           "x": 20,
           "y": 48
-        }
+        },
+        "max_width": 28.2
       },
       "VEHICLE_NSC_PUJ": {
         "field_type": "text",
@@ -2524,7 +2619,8 @@
         "start": {
           "x": 54,
           "y": 48
-        }
+        },
+        "max_width": 7.5
       },
       "VEHICLE_NSC_NUMBER": {
         "field_type": "text",
@@ -2533,7 +2629,8 @@
         "start": {
           "x": 64,
           "y": 48
-        }
+        },
+        "max_width": 41.2
       },
       "REASON_ALCOHOL_90": {
         "field_type": "checkbox",
@@ -2604,7 +2701,8 @@
         "start": {
           "x": 6,
           "y": 102
-        }
+        },
+        "max_width": 99.2
       },
       "OFFICER_SIGNATURE": {
         "field_type": "text",
@@ -2613,7 +2711,8 @@
         "start": {
           "x": 6,
           "y": 110
-        }
+        },
+        "max_width": 74.5
       },
       "OFFICER_BADGE_NUMBER": {
         "field_type": "text",
@@ -2622,7 +2721,8 @@
         "start": {
           "x": 83,
           "y": 110
-        }
+        },
+        "max_width": 22.2
       },
       "AGENCY_NAME": {
         "field_type": "text",
@@ -2631,7 +2731,8 @@
         "start": {
           "x": 6,
           "y": 117
-        }
+        },
+        "max_width": 59.9
       },
       "AGENCY_FILE_NUMBER": {
         "field_type": "text",
@@ -2640,7 +2741,8 @@
         "start": {
           "x": 68,
           "y": 117
-        }
+        },
+        "max_width": 37.2
       },
       "VEHICLE_YEAR": {
         "field_type": "text",
@@ -2649,7 +2751,8 @@
         "start": {
           "x": 6,
           "y": 131
-        }
+        },
+        "max_width": 9.7
       },
       "VEHICLE_MAKE": {
         "field_type": "text",
@@ -2659,7 +2762,8 @@
         "start": {
           "x": 18.2,
           "y": 131
-        }
+        },
+        "max_width": 15.2
       },
       "VEHICLE_MODEL": {
         "field_type": "text",
@@ -2669,7 +2773,8 @@
         "start": {
           "x": 36,
           "y": 131
-        }
+        },
+        "max_width": 13.8
       },
       "VEHICLE_COLOR": {
         "field_type": "text",
@@ -2678,7 +2783,8 @@
         "start": {
           "x": 53,
           "y": 131
-        }
+        },
+        "max_width": 12.6
       },
       "VEHICLE_JURISDICTION": {
         "field_type": "text",
@@ -2687,7 +2793,8 @@
         "start": {
           "x": 73,
           "y": 131
-        }
+        },
+        "max_width": 10.1
       },
       "VEHICLE_PLATE_NUMBER": {
         "field_type": "text",
@@ -2696,7 +2803,8 @@
         "start": {
           "x": 86,
           "y": 131
-        }
+        },
+        "max_width": 19.2
       },
       "RELEASE_LOCATION_KEYS": {
         "field_type": "text",
@@ -2705,7 +2813,8 @@
         "start": {
           "x": 6,
           "y": 138.5
-        }
+        },
+        "max_width": 48.3
       },
       "RELEASE_LOCATION_VEHICLE": {
         "field_type": "text",
@@ -2714,7 +2823,8 @@
         "start": {
           "x": 58,
           "y": 138.5
-        }
+        },
+        "max_width": 47.2
       },
       "RELEASE_PERSON": {
         "field_type": "text",
@@ -2723,7 +2833,8 @@
         "start": {
           "x": 6,
           "y": 146
-        }
+        },
+        "max_width": 38.9
       },
       "RELEASE_DATE": {
         "field_type": "text",
@@ -2780,7 +2891,8 @@
         "start": {
           "x": 175,
           "y": 17
-        }
+        },
+        "max_width": 39.3
       },
       "ECOS_DRIVER_NAME": {
         "field_type": "text",
@@ -2792,7 +2904,8 @@
         "start": {
           "x": 122,
           "y": 20.7
-        }
+        },
+        "max_width": 74.2
       },
       "ECOS_OFFICER_NAME": {
         "field_type": "text",
@@ -2801,7 +2914,8 @@
         "start": {
           "x": 120,
           "y": 32
-        }
+        },
+        "max_width": 62.2
       },
       "ECOS_OFFICER_BADGE_NUMBER": {
         "field_type": "text",
@@ -2810,7 +2924,8 @@
         "start": {
           "x": 185,
           "y": 32
-        }
+        },
+        "max_width": 29.0
       },
       "ECOS_AGENCY_NAME": {
         "field_type": "text",
@@ -2819,7 +2934,8 @@
         "start": {
           "x": 120,
           "y": 40
-        }
+        },
+        "max_width": 62.2
       },
       "ECOS_DATE_CERTIFIED": {
         "field_type": "text",
@@ -2885,7 +3001,8 @@
         "start": {
           "x": 53,
           "y": 35.7
-        }
+        },
+        "max_width": 83
       },
       "DRIVER_DOB": {
         "field_type": "text",
@@ -2895,7 +3012,8 @@
         "start": {
           "x": 143,
           "y": 35.7
-        }
+        },
+        "max_width": 18
       },
       "DRIVER_GENDER": {
         "field_type": "text",
@@ -2904,7 +3022,8 @@
         "start": {
           "x": 169,
           "y": 35.7
-        }
+        },
+        "max_width": 8
       },
       "DRIVER_ADDRESS": {
         "field_type": "text",
@@ -2916,7 +3035,8 @@
         "start": {
           "x": 53,
           "y": 42.2
-        }
+        },
+        "max_width": 78
       },
       "DRIVER_PROVINCE": {
         "field_type": "text",
@@ -2925,7 +3045,8 @@
         "start": {
           "x": 140,
           "y": 42.2
-        }
+        },
+        "max_width": 7.5
       },
       "DRIVER_POSTAL_CODE": {
         "field_type": "text",
@@ -2934,7 +3055,8 @@
         "start": {
           "x": 153,
           "y": 42.2
-        }
+        },
+        "max_width": 24
       },
       "DRIVER_DL_NUMBER": {
         "field_type": "text",
@@ -2943,7 +3065,8 @@
         "start": {
           "x": 53,
           "y": 48.5
-        }
+        },
+        "max_width": 26
       },
       "DRIVER_DL_CLASS": {
         "field_type": "text",
@@ -2952,7 +3075,8 @@
         "start": {
           "x": 85,
           "y": 48.5
-        }
+        },
+        "max_width": 4.5
       },
       "DRIVER_DL_EXPIRY": {
         "field_type": "text",
@@ -2961,7 +3085,8 @@
         "start": {
           "x": 97,
           "y": 48.5
-        }
+        },
+        "max_width": 12
       },
       "OUT_OF_PROVINCE_DL_NUMBER": {
         "field_type": "text",
@@ -2970,7 +3095,8 @@
         "start": {
           "x": 115,
           "y": 48.5
-        }
+        },
+        "max_width": 42
       },
       "DRIVER_DL_PROVINCE": {
         "field_type": "text",
@@ -2979,7 +3105,8 @@
         "start": {
           "x": 163,
           "y": 48.5
-        }
+        },
+        "max_width": 14
       },
       "SEIZED_DL": {
         "field_type": "checkbox",
@@ -3028,7 +3155,8 @@
         "start": {
           "x": 140,
           "y": 55
-        }
+        },
+        "max_width": 37
       },
       "NOTICE_DATE": {
         "field_type": "text",
@@ -3056,7 +3184,8 @@
         "start": {
           "x": 67,
           "y": 66
-        }
+        },
+        "max_width": 37
       },
       "LOCATION_CITY": {
         "field_type": "text",
@@ -3065,7 +3194,8 @@
         "start": {
           "x": 120,
           "y": 66
-        }
+        },
+        "max_width": 21
       },
       "IRP_DURARION_3_DAYS": {
         "field_type": "checkbox",
@@ -3124,7 +3254,8 @@
         "start": {
           "x": 47,
           "y": 112.5
-        }
+        },
+        "max_width": 37.5
       },
       "OFFICER_SIGNATURE": {
         "field_type": "text",
@@ -3133,7 +3264,8 @@
         "start": {
           "x": 87.5,
           "y": 112.5
-        }
+        },
+        "max_width": 54
       },
       "OFFICER_BADGE_NUMBER": {
         "field_type": "text",
@@ -3142,7 +3274,8 @@
         "start": {
           "x": 144.5,
           "y": 112.5
-        }
+        },
+        "max_width": 33
       },
       "AGENCY_NAME": {
         "field_type": "text",
@@ -3151,7 +3284,8 @@
         "start": {
           "x": 47,
           "y": 117
-        }
+        },
+        "max_width": 72
       },
       "AGENCY_FILE_NUMBER": {
         "field_type": "text",
@@ -3160,7 +3294,8 @@
         "start": {
           "x": 122,
           "y": 117
-        }
+        },
+        "max_width": 55
       },
       "ECOS_OFFICER_NAME": {
         "field_type": "text",
@@ -3169,7 +3304,8 @@
         "start": {
           "x": 48.7,
           "y": 159
-        }
+        },
+        "max_width": 40
       },
       "ECOS_NOTICE_DATE": {
         "field_type": "text",
@@ -3191,7 +3327,8 @@
         "start": {
           "x": 63,
           "y": 164
-        }
+        },
+        "max_width": 64.5
       },
       "ECOS_DATE_CERTIFIED": {
         "field_type": "text",
@@ -3210,7 +3347,8 @@
         "start": {
           "x": 111,
           "y": 170
-        }
+        },
+        "max_width": 29
       },
       "ECOS_OFFICER_BADGE_NUMBER": {
         "field_type": "text",
@@ -3219,7 +3357,8 @@
         "start": {
           "x": 158.5,
           "y": 170
-        }
+        },
+        "max_width": 14
       },
       "DRIVER_COPY": {
         "field_type": "always",
@@ -3269,7 +3408,8 @@
         "start": {
           "x": 49.5,
           "y": 32.5
-        }
+        },
+        "max_width": 36
       },
       "RTS_DRIVER_FIRST_NAME": {
         "field_type": "text",
@@ -3280,7 +3420,8 @@
         "start": {
           "x": 90.5,
           "y": 32.5
-        }
+        },
+        "max_width": 36
       },
       "RTS_AGENCY_FILE_NUMBER": {
         "field_type": "text",
@@ -3289,7 +3430,8 @@
         "start": {
           "x": 141,
           "y": 32.5
-        }
+        },
+        "max_width": 31.5
       },
       "RTS_DATE_OF_DRIVING": {
         "field_type": "text",
@@ -3308,7 +3450,8 @@
         "start": {
           "x": 134,
           "y": 40.5
-        }
+        },
+        "max_width": 38.5
       },
       "RTS_WITNESSED_BY_OFFICER": {
         "field_type": "checkbox",
@@ -3444,7 +3587,8 @@
         "start": {
           "x": 97,
           "y": 90
-        }
+        },
+        "max_width": 73
       },
       "RTS_OBSERVED_YES": {
         "field_type": "checkbox",
@@ -3522,7 +3666,8 @@
         "start": {
           "x": 83,
           "y": 115
-        }
+        },
+        "max_width": 17
       },
       "RTS_FIRST_ASD_TIME": {
         "field_type": "text",
@@ -3680,7 +3825,8 @@
         "start": {
           "x": 83,
           "y": 133.5
-        }
+        },
+        "max_width": 17
       },
       "RTS_SECOND_ASD_TIME": {
         "field_type": "text",
@@ -3748,7 +3894,8 @@
         "start": {
           "x": 106,
           "y": 158
-        }
+        },
+        "max_width": 30
       },
       "RTS_OFFICER_FIRST_NAME": {
         "field_type": "text",
@@ -3757,7 +3904,8 @@
         "start": {
           "x": 140,
           "y": 158
-        }
+        },
+        "max_width": 30
       },
       "RTS_OFFICER_BADGE": {
         "field_type": "text",
@@ -3766,7 +3914,8 @@
         "start": {
           "x": 140,
           "y": 168
-        }
+        },
+        "max_width": 30
       }
     },
     "DRIVER": [

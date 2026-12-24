@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { printFormatHelper, printCheckHelper } from "../helpers/helperServices";
 import "./svgPrint.scss";
+import { fitTextProps } from "./fitText";
 import formFieldLayoutVersion1 from "./version1/print_layout.json";
 import formFieldLayoutVersion2 from "./version2/print_layout.json";
 
@@ -126,6 +127,7 @@ export const SVGprint: React.FC<SVGPrintProps> = ({
             if (!field) return null;
 
             if (field["field_type"] === "text") {
+              const text = printFormatHelper(values, field, item, impoundLotOperators);
               return (
                 <text
                   key={fieldKey}
@@ -134,8 +136,9 @@ export const SVGprint: React.FC<SVGPrintProps> = ({
                   y={`${field["start"]["y"]}px`}
                   className={field["classNames"]}
                   fill="black"
+                  {...fitTextProps(text, field["max_width"], field["classNames"])}
                 >
-                  {printFormatHelper(values, field, item, impoundLotOperators)}
+                  {text}
                 </text>
               );
             } else if (field["field_type"] === "checkbox") {
