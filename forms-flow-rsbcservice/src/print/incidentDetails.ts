@@ -47,7 +47,10 @@ const getCanvasMeasure = (): Measure | null => {
   canvasMeasure = null;
   try {
     if (typeof OffscreenCanvas !== "undefined") {
-      const ctx = new OffscreenCanvas(1, 1).getContext("2d");
+      const ctx = new OffscreenCanvas(1, 1).getContext("2d") as unknown as {
+        font: string;
+        measureText: (text: string) => { width: number };
+      } | null;
       if (ctx) {
         // Measure at a large size and scale down, which avoids rounding at tiny sizes.
         ctx.font = `100px ${FONT_FAMILY}`;
