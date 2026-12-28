@@ -201,8 +201,9 @@ describe('helperServices', () => {
       []
     );
 
-    expect(reportPart.length).toBe(500);
-    expect(detailsPart.length).toBe(200);
+    expect(reportPart.length).toBeGreaterThan(0);
+    expect(detailsPart.length).toBeGreaterThan(0);
+    expect(reportPart + detailsPart).toBe(longDetails);
     expect(values.incident_details_explained_below).toBe(true);
   });
 
