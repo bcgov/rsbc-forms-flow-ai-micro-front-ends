@@ -135,6 +135,34 @@ describe('PrintServices', () => {
     expect(children[0].props.formType).toBe('DRIVER');
   });
 
+  test('skips DETAILS form when incident details fit on the report page', async () => {
+    const service = new PrintServices();
+    const values = {
+      VI: true,
+      incident_details: 'THE DRIVER WAS SPEEDING. '.repeat(21), // 525 characters
+      form_version: 'version1',
+    };
+
+    const rendered = await service.renderSVGForm(values, false, false, 'stageOne', false);
+
+    const formTypes = getChildren(rendered).map((c: any) => c.props.formType);
+    expect(formTypes).toEqual(['DRIVER']);
+  });
+
+  test('adds DETAILS form when incident details do not fit on the report page', async () => {
+    const service = new PrintServices();
+    const values = {
+      VI: true,
+      incident_details: 'THE DRIVER WAS SPEEDING. '.repeat(40), // 1000 characters
+      form_version: 'version1',
+    };
+
+    const rendered = await service.renderSVGForm(values, false, false, 'stageOne', false);
+
+    const formTypes = getChildren(rendered).map((c: any) => c.props.formType);
+    expect(formTypes).toEqual(['DRIVER', 'DETAILS']);
+  });
+
   test('uses version1 as fallback when form_version is missing', async () => {
     const service = new PrintServices();
     const values = {
