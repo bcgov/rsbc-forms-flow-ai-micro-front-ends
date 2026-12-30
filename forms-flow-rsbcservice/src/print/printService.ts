@@ -1,6 +1,7 @@
 import React, { JSX } from "react";
 import { formsPNGVersions } from "../helpers/helperServices";
 import { SVGprint } from "./svgPrint";
+import { splitIncidentDetails } from "./incidentDetails";
 import { OfflineFetchService } from "../formsflow-rsbcservices";
 
 interface ComponentSettings {
@@ -143,7 +144,7 @@ class PrintServices {
         values["TwentyFourHour"] &&
         item === "TwentyFourHour") ||
       (formKey === "ILO" && values["vehicle_impounded"] === "NO") ||
-      (formKey === "DETAILS" && (values["incident_details_attached"] || values["incident_details"]?.length < 500))
+      (formKey === "DETAILS" && (values["incident_details_attached"] || !splitIncidentDetails(values["incident_details"])[1]))
     );
   }
 }

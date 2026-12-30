@@ -1,4 +1,5 @@
 import moment from "moment-timezone";
+import { splitIncidentDetails } from "../print/incidentDetails";
 import twentyFourHourDriverform from "../assets/MV2634E_082023_driver.png";
 import twentyFourHourILOform from "../assets/MV2634E_082023_ilo.png";
 import twentyFourHourPoliceform from "../assets/MV2634E_082023_icbc.png";
@@ -362,14 +363,10 @@ const formatReleaseInformation = (
     values["incident_details_explained_below"] = true;
   }
   if (key === "REPORT_INCIDENT_DETAILS") {
-    if (values["incident_details"] && values["incident_details"].length > 500) {
-      return values["incident_details"].substring(0, 500);
-    }
+    return splitIncidentDetails(values["incident_details"])[0];
   }
   if (key === "DETAILS_INCIDENT_DETAILS") {
-    if (values["incident_details"] && values["incident_details"].length > 500) {
-      return values["incident_details"].substring(500);
-    }
+    return splitIncidentDetails(values["incident_details"])[1];
   }
   if (
     key === "IMPOUND_LOT_NAME" ||
